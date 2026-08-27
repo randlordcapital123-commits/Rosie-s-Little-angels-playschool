@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rosie's Little Angels | Play School & Daycare</title>
+<meta name="description" content="Rosie's Little Angels Play School & Daycare in Etwatwa, Gauteng.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<nav class="nav">
+<a href="#home" class="logo"><span class="logo-icon">♥</span><span><b>ROSIE'S</b><small>LITTLE ANGELS</small></span></a>
+<button id="menuBtn" class="menu-btn">☰</button>
+<div id="navMenu" class="nav-menu">
+<a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a href="#admin" class="admin-nav">Admin</a>
+</div>
+</nav>
+</header>
+
+<section id="home" class="hero">
+<div class="hero-image"></div><div class="hero-overlay"></div>
+<div class="hero-content">
+<span class="eyebrow">ETWATWA • GAUTENG • SOUTH AFRICA</span>
+<h1>Where little <em>angels</em> learn, play & grow.</h1>
+<p>A warm township play school and daycare where children can learn with confidence, make friends and enjoy every day.</p>
+<div class="buttons"><a class="btn pink" href="https://wa.me/27647593024?text=Hello%20Rosie's%20Little%20Angels%2C%20I%20would%20like%20to%20enquire%20about%20your%20play%20school." target="_blank">WhatsApp Us</a><a class="btn white" href="tel:0647593024">Call Us</a></div>
+<div class="hero-pills"><span>✓ Caring</span><span>✓ Play-based learning</span><span>✓ Family focused</span></div>
+</div>
+</section>
+
+<section id="about" class="section">
+<div class="split">
+<div>
+<span class="kicker">ABOUT US</span><h2>Big dreams start in little places.</h2>
+<p>Rosie's Little Angels is a proudly community-focused play school and daycare in Etwatwa. We create a cheerful, structured environment where children are encouraged to explore, ask questions, create and grow.</p>
+<p>Our design celebrates the energy, warmth and community spirit of South African township life while keeping the experience professional and child-friendly.</p>
+<div class="values"><div><b>01</b><strong>Safe care</strong><small>Children deserve warmth and attention.</small></div><div><b>02</b><strong>Learning</strong><small>Curiosity is encouraged every day.</small></div><div><b>03</b><strong>Community</strong><small>Families are part of the journey.</small></div><div><b>04</b><strong>Confidence</strong><small>Little wins build big confidence.</small></div></div>
+</div>
+<div class="photo-card"><img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=1100&q=85" alt="African children learning together"><div class="photo-label"><b>Our little angels</b><span>Growing together, every day.</span></div></div>
+</div>
+</section>
+
+<section id="services" class="section services">
+<div class="heading"><div><span class="kicker">OUR PROGRAMMES</span><h2>Care for every little routine.</h2></div><p>Prices and descriptions can be changed from the Admin area.</p></div>
+<div id="servicesGrid" class="cards"></div>
+</section>
+
+<section id="gallery" class="section">
+<div class="heading"><div><span class="kicker">GALLERY</span><h2>Life at Rosie's.</h2></div><p>Replace these photos from the Admin area to keep your gallery fresh.</p></div>
+<div id="galleryGrid" class="gallery"></div>
+</section>
+
+<section class="community">
+<div class="community-inner"><div><span class="kicker">PROUDLY COMMUNITY-BASED</span><h2>Growing tomorrow's leaders, one child at a time.</h2><p>We believe quality early learning should feel welcoming, joyful and close to home.</p></div><a class="btn dark" href="https://wa.me/27647593024?text=Hello%20Rosie's%20Little%20Angels%2C%20I%20would%20like%20information%20about%20enrolment." target="_blank">Enquire about enrolment →</a></div>
+</section>
+
+<section id="contact" class="section contact">
+<div class="split">
+<div><span class="kicker">CONTACT</span><h2>Come say hello.</h2><p>For enrolment, availability, fees and general enquiries, contact us directly.</p>
+<div class="contact-items"><a href="tel:0647593024"><span>☎</span><div><small>Call</small><b>064 759 3024</b></div></a><a href="https://wa.me/27647593024" target="_blank"><span>◉</span><div><small>WhatsApp</small><b>+27 64 759 3024</b></div></a><div><span>⌖</span><div><small>Location</small><b>Etwatwa, Gauteng, South Africa</b></div></div></div></div>
+<div class="contact-box"><h3>Let's chat about your child.</h3><p>Send a WhatsApp message and we'll help you with the next steps.</p><a class="btn pink" href="https://wa.me/27647593024?text=Hello%20Rosie's%20Little%20Angels%2C%20I%20would%20like%20more%20information." target="_blank">Message on WhatsApp</a></div>
+</div>
+</section>
+
+<section id="admin" class="admin-section">
+<div class="admin-wrap">
+<div id="loginBox" class="admin-card">
+<span class="kicker">OWNER AREA</span><h2>Admin login</h2><p>Manage services, prices, descriptions, images and gallery photos.</p>
+<label>Username<input id="adminUser" value="admin"></label><label>Password<input id="adminPass" type="password" placeholder="admin123"></label>
+<button id="loginBtn" class="btn dark">Sign in</button><div id="loginError"></div>
+</div>
+<div id="dashboard" class="admin-card" hidden>
+<div class="dash-head"><div><span class="kicker">DASHBOARD</span><h2>Website manager</h2></div><button id="logout" class="btn outline">Log out</button></div>
+<div class="admin-grid">
+<div><h3>Business information</h3><label>Business name<input id="bizName"></label><label>Phone<input id="bizPhone"></label><label>WhatsApp<input id="bizWA"></label><label>Location<input id="bizLocation"></label><label>About<textarea id="bizAbout"></textarea></label><button id="saveBiz" class="btn dark">Save business details</button></div>
+<div><h3>Brand images</h3><label>Logo<input id="logoUpload" type="file" accept="image/*"></label><div class="drop">Drop logo here</div><label>Hero background<input id="heroUpload" type="file" accept="image/*"></label><div class="drop">Drop hero image here</div><button id="saveBrand" class="btn dark">Save images</button><p class="note">Images are saved in this browser using local storage.</p></div>
+</div>
+<hr><div class="dash-head"><h3>Services</h3><button id="addService" class="btn dark">+ Add service</button></div><div id="adminServices"></div>
+<hr><div class="dash-head"><h3>Gallery</h3><label class="btn dark upload-label">+ Add photos<input id="galleryUpload" type="file" accept="image/*" multiple></label></div><div id="adminGallery" class="admin-gallery"></div>
+</div>
+</div>
+</section>
+
+<footer><b>ROSIE'S LITTLE ANGELS</b><span>Play School & Daycare • Etwatwa, Gauteng</span><span>© <span id="year"></span></span></footer>
+<script src="script.js"></script>
+</body>
+</html>
